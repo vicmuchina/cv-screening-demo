@@ -1,0 +1,7 @@
+{
+  "role": "Junior Python Automation Engineer",
+  "must_have": ["python", "api", "sql", "git"],
+  "nice_to_have": ["openai", "llm", "docker", "linux"],
+  "min_years": 1,
+  "max_years": 3
+}

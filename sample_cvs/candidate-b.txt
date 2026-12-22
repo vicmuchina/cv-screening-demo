@@ -1,0 +1,7 @@
+Candidate B (fictional)
+candidate.b@example.com
+
+4 years experience as a PHP/WordPress developer.
+Skills: PHP, HTML, CSS, JavaScript, WordPress, some Python, Git.
+Maintained websites and small scripts; limited API integration experience.
+Diploma in IT, 2020.

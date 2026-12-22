@@ -1,0 +1,7 @@
+Candidate C (fictional)
+candidate.c@example.com
+
+1 year experience as a data analyst.
+Skills: Python, SQL, Excel, data cleaning, basic APIs.
+Built reports and dashboards; no production automation experience yet.
+BSc Statistics, 2025.

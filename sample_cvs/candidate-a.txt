@@ -1,0 +1,7 @@
+Candidate A (fictional)
+candidate.a@example.com
+
+2 years experience building Python automation and API integrations.
+Skills: Python, REST APIs, SQL, Git, OpenAI API, Linux, Docker.
+Built invoice extraction and email-to-sheet workflows; wrote tests and handover notes.
+BSc Computer Science, 2024.
